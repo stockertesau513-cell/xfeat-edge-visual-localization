@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.DS_Store
+
+# Raw datasets & upstream clone (download instructions in README.md)
+data/
+third_party/
+
+# Large intermediate snapshot artifacts
+results/sample_lowlight_*.png
+results/lowlight_match_snapshot.json

@@ -1,0 +1,51 @@
+{
+  "resolution": "640x480",
+  "top_k": 2000,
+  "cpu_cores_logical": 8,
+  "gpu_name": "NVIDIA GeForce RTX 3060",
+  "pt_weights_mb": 5.96,
+  "onnx_model_mb": 2.53,
+  "numerical_parity": {
+    "feats_max_abs_diff": 4.209578037261963e-06,
+    "feats_mean_abs_diff": 3.3918340136551706e-07,
+    "kpt_heatmap_max_abs_diff": 9.745359420776367e-06,
+    "rel_map_max_abs_diff": 4.455447196960449e-06
+  },
+  "pytorch_cpu": {
+    "mean_ms": 53.75,
+    "median_ms": 53.5,
+    "p95_ms": 55.08,
+    "fps": 18.61,
+    "cpu_util_pct": 95.5,
+    "rss_mb": 686.0,
+    "wall_s": 2.15
+  },
+  "onnxruntime_cpu": {
+    "mean_ms": 16.66,
+    "median_ms": 16.45,
+    "p95_ms": 17.81,
+    "fps": 60.02,
+    "cpu_util_pct": 95.9,
+    "rss_mb": 741.6,
+    "wall_s": 1.0
+  },
+  "onnxruntime_cpu_4t": {
+    "mean_ms": 18.2,
+    "median_ms": 18.15,
+    "p95_ms": 18.73,
+    "fps": 54.94,
+    "cpu_util_pct": 49.8,
+    "rss_mb": 788.2,
+    "wall_s": 1.09
+  },
+  "pytorch_gpu": {
+    "mean_ms": 5.59,
+    "median_ms": 5.42,
+    "p95_ms": 6.86,
+    "fps": 178.9,
+    "cpu_util_pct": 12.5,
+    "rss_mb": 1485.9,
+    "wall_s": 0.56
+  },
+  "speedup_ort_vs_pt_cpu": 3.23
+}
